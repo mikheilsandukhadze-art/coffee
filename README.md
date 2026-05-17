@@ -1,2 +1,2 @@
 # coffee
-coffee projects
+coffee project
